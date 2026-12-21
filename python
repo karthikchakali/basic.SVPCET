@@ -1,0 +1,10 @@
+- `feature/user-profile`
+- `feature/payment-retry`
+- `fix/login-redirect`
+- `bugfix/mobile-nav`
+- `docs/api-reference`
+- `chore/dependency-update`
+- `refactor/auth-service`
+- `test/checkout-flow`
+- `hotfix/security-patch`
+- `release/v1.2.0`
